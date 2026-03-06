@@ -38,7 +38,7 @@ const menu: MenuGroup[] = [
         modifiers: [
           { name: "Add Egg", price: 1.25 },
           { name: "Add Fries", price: 3.99 },
-          { name: "Add Sauce (ketchup / mayo / hot sauce)", price: 0 },
+          { name: "Add Sauce (ketchup / mayo / hot sauce)", price: 1.50 },
           { name: "Extra Bacon", price: 1.5 },
           { name: "Hash Brown", price: 1.99 },
           { name: "Bagel Instead of Roll", price: 0.75 }
@@ -52,7 +52,7 @@ const menu: MenuGroup[] = [
         modifiers: [
           { name: "Add Egg", price: 1.25 },
           { name: "Add Fries", price: 3.99 },
-          { name: "Add Sauce (ketchup / mayo / hot sauce)", price: 0 },
+          { name: "Add Sauce (ketchup / mayo / hot sauce)", price: 1.50 },
           { name: "Extra Sausage", price: 1.5 },
           { name: "Hash Brown", price: 1.99 },
           { name: "Bagel Instead of Roll", price: 0.75 }
@@ -174,10 +174,10 @@ const menu: MenuGroup[] = [
         price: 2.5,
         description: "Assorted bottled or fountain drinks.",
         modifiers: [
-          { name: "Coke", price: 0 },
-          { name: "Diet Coke", price: 0 },
-          { name: "Sprite", price: 0 },
-          { name: "Water", price: 0 }
+          { name: "Coke", price: 5 },
+          { name: "Diet Coke", price: 5 },
+          { name: "Sprite", price: 5 },
+          { name: "Water", price: 4 }
         ]
       }
     ]
