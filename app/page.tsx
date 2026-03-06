@@ -61,7 +61,7 @@ const menu: MenuGroup[] = [
       {
         id: "fresh-fruit",
         name: "Fresh Fruit Bowl",
-        price: 6.49,
+        price: 7.49,
         description: "Seasonal fruit served chilled.",
         modifiers: [
           { name: "Add Granola", price: 1.0 },
@@ -171,7 +171,7 @@ const menu: MenuGroup[] = [
       {
         id: "soda",
         name: "Soft Drink",
-        price: 2.5,
+        price: 5.0,
         description: "Assorted bottled or fountain drinks.",
         modifiers: [
           { name: "Coke", price: 5 },
